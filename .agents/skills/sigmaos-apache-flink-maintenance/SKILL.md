@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apache-flink-maintenance
-description: Maintain SigmaOS-apache-flink (sigmaos): Apache Flink service manager.
+description: "Maintain SigmaOS-apache-flink (sigmaos): Apache Flink service manager."
 ---
 
 # SigmaOS-apache-flink Maintenance & Parity Skill
