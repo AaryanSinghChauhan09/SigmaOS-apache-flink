@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-apache-flink
 - **Description:** Apache Flink service manager.
-- **Implementation:** shell tool(s): `sigmaos-flink`
+- **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-flink`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: fix build/test gates in wiki staging and agent rules (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
