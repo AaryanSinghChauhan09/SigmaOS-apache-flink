@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  flink_service
+- Provides:  `flink_service`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
