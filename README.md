@@ -3,7 +3,7 @@
 - **Description:** Apache Flink service manager.
 - **Kind:** cli_tool
 - **Language:** Shell · **Maturity:** Stable
-- **Implementation:** Shell tool(s): `sigmaos-flink`
+- **Implementation:** shell tool(s): `sigmaos-flink`
 - **Tests:** `tests/` present
 - **Provides:** `flink_service`
 
